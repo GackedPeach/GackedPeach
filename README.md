@@ -1,6 +1,6 @@
 # Hey, I'm GackedPeach 👋
 
-Mostly playing around with code and building things I want to use. Learning as I go, with some AI help along the way.
+Mostly playing around with code and building things I want to use. Learning as I go.
 
 ### What I'm working on
 
