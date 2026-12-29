@@ -31,6 +31,6 @@ A portable Windows utility that combines Google Takeout ZIP files into a local b
 
 ## Beyond GitHub
 
-I'm building [Shifty's Tech](https://shiftystech.com), an Australian electronics and maker store, with the aim of making tinkering and learning more accessible.
+I'm building [Shifty's Tech](https://shiftystech.com.au), an Australian electronics and maker store, with the aim of making tinkering and learning more accessible.
 
 Always experimenting, always learning. If you try something I've built, feedback is welcome.
