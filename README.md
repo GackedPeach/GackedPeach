@@ -1,15 +1,36 @@
 # Hey, I'm GackedPeach 👋
 
-Mostly playing around with code and building things I want to use. Learning as I go.
+Australian tech tinkerer, independent maker and curious learner.
 
-### What I'm working on
+I enjoy building useful little tools, experimenting with technology and figuring out how things work — and occasionally how they break. Mostly learning as I go and having fun with it.
 
-**[File Organiser Pro](https://github.com/GackedPeach/folder-tidy)** is my main project at the moment. It's a desktop app for sorting messy folders into organised copies, while leaving the originals alone.
+## What I'm building
 
-The **v1.2 beta** is up for Windows, Mac and Linux. Still a work in progress, so feedback is welcome.
+### [File Organiser Pro](https://github.com/GackedPeach/folder-tidy)
 
-[Grab the beta](https://github.com/GackedPeach/folder-tidy/releases) · [Have a look at the code](https://github.com/GackedPeach/folder-tidy/tree/main/file-organiser-pro) · [Report a bug](https://github.com/GackedPeach/folder-tidy/issues/new?template=bug_report.yml)
+A desktop app that sorts messy folders into organised copies, leaving your original files where they are.
 
-### Other things
+**Status:** v1.2 beta. Windows, macOS and Linux builds are available; check the release notes for platform-specific versions.
 
-I'm also putting together a Shopify store for cybersecurity and IoT gear. A mix of store building, tech tinkering, and seeing what I can get working.
+[Download the beta](https://github.com/GackedPeach/folder-tidy/releases) · [Source code](https://github.com/GackedPeach/folder-tidy/tree/main/file-organiser-pro) · [Report a bug](https://github.com/GackedPeach/folder-tidy/issues/new?template=bug_report.yml)
+
+### [Finish Your Takeout](https://github.com/GackedPeach/Finish-Your-Takeout)
+
+A portable Windows utility that combines Google Takeout ZIP files into a local backup with an offline photo gallery. Your exports stay yours.
+
+**Status:** v1.0.0 for Windows.
+
+[Download the release](https://github.com/GackedPeach/Finish-Your-Takeout/releases) · [Browse the code](https://github.com/GackedPeach/Finish-Your-Takeout) · [Feedback and issues](https://github.com/GackedPeach/Finish-Your-Takeout/issues)
+
+## Things I'm interested in
+
+- Linux, networking and system administration
+- Cybersecurity and online privacy
+- Electronics, microcontrollers and IoT
+- Game development and AI-assisted projects
+
+## Beyond GitHub
+
+I'm building [Shifty's Tech](https://shiftystech.com), an Australian electronics and maker store, with the aim of making tinkering and learning more accessible.
+
+Always experimenting, always learning. If you try something I've built, feedback is welcome.
